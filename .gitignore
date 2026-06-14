@@ -1,0 +1,48 @@
+# .gitignore for Transcribe project
+# -------------------------------------------------
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+*.pyd
+*.pyo
+*.pyd
+*.pyo
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+# Environment files (contain secrets)
+.env
+*.env
+# Build artifacts
+build/
+dist/
+*.egg-info/
+# Logs
+*.log
+backend/logs/
+# VSCode
+.vscode/
+# macOS
+.DS_Store
+# IDEs
+.idea/
+*.iml
+# Node modules (if any)
+frontend/node_modules/
+# npm debug logs
+npm-debug.log
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+# Pytest cache
+.pytest_cache/
+# Miscellaneous
+*.tmp
